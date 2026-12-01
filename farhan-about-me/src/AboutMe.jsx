@@ -8,7 +8,7 @@ function AboutMe() {
       eyebrow: "Fantasy football",
       description: "A Guillotine fantasy football league.",
       stack: "React frontend · Python FastAPI backend",
-      link: "https://github.com/alifarhan7974/guilliotine-dashboard",
+      link: "https://github.com/alifarhan7974/guillotine-dashboard",
     },
     {
       title: "UCSC Autograder Python Client",
@@ -59,13 +59,7 @@ function AboutMe() {
       </header>
 
       <section className="border-b border-slate-200 py-10 text-left" aria-labelledby="github-heading">
-        <div className="flex flex-wrap items-baseline justify-between gap-3">
-          <div>
-            <p className="mb-2 text-xs font-semibold uppercase tracking-[0.16em] text-blue-600">Live data</p>
-            <h2 id="github-heading" className="m-0 text-2xl font-bold tracking-tight text-slate-950">GitHub activity</h2>
-          </div>
-          <a className="text-sm font-medium text-blue-700 underline-offset-4 hover:underline" href="https://github.com/alifarhan7974" target="_blank" rel="noopener noreferrer">View profile ↗</a>
-        </div>
+        <h2 id="github-heading" className="m-0 text-2xl font-bold tracking-tight text-slate-950">GitHub activity</h2>
 
         {githubStats.status === "loading" && <p className="mt-5 text-slate-600">Fetching GitHub activity…</p>}
 
