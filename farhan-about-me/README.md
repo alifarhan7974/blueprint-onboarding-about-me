@@ -1,16 +1,19 @@
-# React + Vite
+# Farhan's About Me Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Run locally
 
-Currently, two official plugins are available:
+```bash
+npm install
+cp .env.example .env
+npm run dev
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live GitHub activity
 
-## React Compiler
+The page displays public-repository and follower counts plus a rolling past-year contribution total. To enable it locally:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Create a fine-grained GitHub personal access token. It needs no repository permissions for this public-profile query.
+2. Copy `.env.example` to `.env` and replace the placeholder value with the token.
+3. Restart `npm run dev`.
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+`GITHUB_TOKEN` is read only by the local Vite server and is never sent to the browser. Do not rename it to `VITE_GITHUB_TOKEN`, because Vite exposes variables with that prefix to client-side code.
